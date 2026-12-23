@@ -3,8 +3,8 @@ class Envrcctl < Formula
 
   desc "Manage .envrc with managed blocks and OS-backed secrets"
   homepage "https://github.com/rioriost/envrcctl"
-  url "https://github.com/rioriost/envrcctl/releases/download/0.4.0/envrcctl-0.4.0.tar.gz"
-  sha256 "77b57b9044bcc111f1a6f9fc33eeefbc38fd98370eaf3271b314a9cb50bc4c73"
+  url "https://github.com/rioriost/envrcctl/releases/download/0.4.1/envrcctl-0.4.1.tar.gz"
+  sha256 "dfd6fecd2da581f5479f268515ed64f4c78040dc15112a34c8ebefd3f3148604"
   license "MIT"
 
   depends_on "python@3.14"
@@ -14,8 +14,8 @@ class Envrcctl < Formula
       depends_on macos: :tahoe
 
       resource "envrcctl-macos-auth-arm64" do
-        url "https://github.com/rioriost/envrcctl/releases/download/0.4.0/envrcctl-macos-auth-0.4.0-arm64.tar.gz"
-        sha256 "56d6ca4a715a87f736ec4cf334203c0476e69aa03ed41e2fd37fbbfad511d513"
+        url "https://github.com/rioriost/envrcctl/releases/download/0.4.1/envrcctl-macos-auth-0.4.1-arm64.tar.gz"
+        sha256 "19b72929a0cc19b5722026f1d5a6bf783676c06da5da39943c370438edcff8af"
       end
     end
   end
@@ -61,8 +61,8 @@ class Envrcctl < Formula
   end
 
   resource "envrcctl-wheel" do
-    url "https://github.com/rioriost/envrcctl/releases/download/0.4.0/envrcctl-0.4.0-py3-none-any.whl", using: :nounzip
-    sha256 "6553b46696c5d6bf83b0515534271700b28890a52931e2dbab0c51642af48dfb"
+    url "https://github.com/rioriost/envrcctl/releases/download/0.4.1/envrcctl-0.4.1-py3-none-any.whl", using: :nounzip
+    sha256 "7dcbc2ea5bdc35d46c86e2efd784a5ab2f8284d7a5917eee4ea300f042c1e5f3"
   end
 
   def install
